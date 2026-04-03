@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nam24 — 홈페이지</title>
+  <meta name="description" content="Nam24 개인 홈페이지입니다." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* System font fallback when Google Fonts is unavailable */
+    @font-face {
+      font-family: 'Noto Sans KR';
+      src: local('Apple SD Gothic Neo'), local('Malgun Gothic'), local('맑은 고딕');
+    }
+  </style>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── Navigation ── -->
+  <nav>
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">Nam24</a>
+      <ul class="nav-links">
+        <li><a href="#about">소개</a></li>
+        <li><a href="#projects">프로젝트</a></li>
+        <li><a href="#contact">연락처</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ── Hero ── -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-badge">👋 안녕하세요!</div>
+      <h1 class="hero-title">Nam24의<br />홈페이지에<br />오신 걸 환영해요</h1>
+      <p class="hero-subtitle">개발과 창작을 즐기는 공간입니다. 다양한 프로젝트와 이야기를 공유합니다.</p>
+      <div class="btn-group">
+        <a href="#projects" class="btn btn-primary">프로젝트 보기</a>
+        <a href="#contact" class="btn btn-outline">연락하기</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── About ── -->
+  <section id="about">
+    <div class="section-inner">
+      <div class="about-grid">
+        <div class="about-text fade-in">
+          <p class="section-label">About</p>
+          <h2 class="section-title">안녕하세요, Nam24입니다</h2>
+          <p>새로운 것을 배우고 만드는 것을 좋아합니다. 코드 한 줄 한 줄에 정성을 담아 유용한 것들을 만들어가고 있습니다.</p>
+          <p>웹 개발부터 다양한 사이드 프로젝트까지, 꾸준히 성장하고 있습니다.</p>
+          <div class="skills-list">
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Git</span>
+          </div>
+        </div>
+        <div class="about-stats fade-in">
+          <div class="stat-card">
+            <div class="stat-number counter" data-target="24">0</div>
+            <div class="stat-label">진행한 프로젝트</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number counter" data-target="365">0</div>
+            <div class="stat-label">꾸준한 개발 일수</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number counter" data-target="5">0</div>
+            <div class="stat-label">사용 언어</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number counter" data-target="100">0</div>
+            <div class="stat-label">커피 잔 ☕</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Projects ── -->
+  <section id="projects">
+    <div class="section-inner">
+      <p class="section-label fade-in">Projects</p>
+      <h2 class="section-title fade-in">프로젝트</h2>
+      <p class="section-desc fade-in">직접 만들고 경험한 프로젝트들입니다.</p>
+      <div class="projects-grid">
+        <div class="project-card fade-in">
+          <div class="project-icon">🌐</div>
+          <h3 class="project-title">개인 홈페이지</h3>
+          <p class="project-desc">지금 보고 계신 이 홈페이지입니다. 순수 HTML/CSS/JS로 제작하였습니다.</p>
+          <div class="project-tags">
+            <span class="project-tag">HTML</span>
+            <span class="project-tag">CSS</span>
+            <span class="project-tag">JavaScript</span>
+          </div>
+        </div>
+        <div class="project-card fade-in">
+          <div class="project-icon">⚡</div>
+          <h3 class="project-title">자동화 스크립트</h3>
+          <p class="project-desc">반복적인 작업을 자동화하여 생산성을 높이는 Python 스크립트 모음입니다.</p>
+          <div class="project-tags">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">Automation</span>
+          </div>
+        </div>
+        <div class="project-card fade-in">
+          <div class="project-icon">🛠️</div>
+          <h3 class="project-title">다음 프로젝트</h3>
+          <p class="project-desc">현재 개발 중인 새로운 프로젝트입니다. 곧 공개될 예정입니다.</p>
+          <div class="project-tags">
+            <span class="project-tag">Coming Soon</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Contact ── -->
+  <section id="contact">
+    <div class="section-inner">
+      <div class="contact-card fade-in">
+        <p class="section-label">Contact</p>
+        <h2 class="section-title">연락하기</h2>
+        <p>새로운 아이디어나 협업 제안이 있으시면 언제든지 편하게 연락 주세요!</p>
+        <a href="mailto:hello@example.com" class="btn btn-primary">이메일 보내기</a>
+        <div class="social-links">
+          <a href="https://github.com/namhochan" class="social-link" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.021c0 4.428 2.865 8.185 6.839 9.504.5.092.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.34-3.369-1.34-.454-1.154-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.004.071 1.532 1.032 1.532 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.563 9.563 0 0 1 12 6.844a9.57 9.57 0 0 1 2.504.337c1.909-1.296 2.747-1.026 2.747-1.026.546 1.378.203 2.397.1 2.65.64.7 1.028 1.595 1.028 2.688 0 3.847-2.338 4.695-4.566 4.944.359.309.678.919.678 1.852 0 1.337-.012 2.416-.012 2.744 0 .267.18.579.688.481C19.138 20.203 22 16.447 22 12.021 22 6.484 17.523 2 12 2z"/>
+            </svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <p>© 2024 Nam24. Made with ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
